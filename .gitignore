@@ -1,0 +1,24 @@
+# Keil MDK 编译产物与个人配置
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+*.hex
+*.axf
+*.bin
+*.map
+*.lst
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.sct
+*.bak
+*.scvd
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

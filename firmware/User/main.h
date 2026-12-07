@@ -1,0 +1,6 @@
+#include "stm32f10x.h"
+#include "Delay.h"
+#include "key.h"
+#include "sys.h"
+#include "time.h"
+#include "smg.h"
