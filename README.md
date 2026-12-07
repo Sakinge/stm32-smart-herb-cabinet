@@ -109,7 +109,7 @@ firmware/
 |---|---|
 | [docs/schematic/schematic.png](docs/schematic/schematic.png)（2208×1562 预览图） | [docs/schematic/pcb.pdf](docs/schematic/pcb.pdf) |
 
-完整原理图 PDF（18 MB 矢量版）与答辩 PPT 放在 [Releases](../../releases) 里。
+完整原理图 PDF（18 MB 矢量版）与答辩 PPT 放在 [Releases](https://github.com/Sakinge/stm32-smart-herb-cabinet/releases/tag/v1.0) 里。
 
 ## 团队
 
