@@ -1,0 +1,14 @@
+# 二进制文件不做换行符转换
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.gif   binary
+*.mp4   binary
+*.hex   binary
+*.bin   binary
+
+# 源码统一 LF
+*.c     text eol=lf
+*.h     text eol=lf
+*.s     text eol=lf
+*.md    text eol=lf
